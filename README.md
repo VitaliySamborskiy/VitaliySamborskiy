@@ -15,10 +15,8 @@ Based in Ivano-Frankivsk / Kyiv, Ukraine. I build backend services and React int
 ## What I build
 
 - **Commercial work:** enterprise platform and ERP (NestJS microservices, contract workflows, report exports, React admin screens).
-- **IWatermelon:** a production Ukrainian Discord bot, listed on top.gg. Modular event-driven architecture, PostgreSQL with migrations, Valkey cache, UA/EN localization, CI on every pull request. I built it alone and run it on my own VPS.
+- **Personal project:** my own Discord bot.
 - **Agent tooling:** design rules, skills, hooks and verifier sub-agents for AI-assisted development, plus a CI agent that keeps a project knowledge base in sync with the code.
-
-My production code is in private repositories, so this profile shows older learning projects. I am glad to walk through the real work in an interview.
 
 ## Contact
 
