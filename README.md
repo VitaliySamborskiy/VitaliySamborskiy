@@ -1,38 +1,25 @@
-# Hi there, I'm Vitaliy! 👋
+# Hi, I'm Vitalii 👋
 
-Creative-thinking front-end developer with a background in design 🌌
+**Full-Stack Developer · Node.js, TypeScript, React · AI-assisted engineering**
 
+Based in Ivano-Frankivsk / Kyiv, Ukraine. I build backend services and React interfaces, and I write the rules and automated checks that let AI coding agents work in a repository safely. Background in multimedia design.
 
-### Skills 🛠
+## What I work with
 
-<div>
-   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" />
-</div>
- 
-### Learning 🎓
+- **Backend:** Node.js, TypeScript, NestJS, Express, REST, gRPC, BullMQ
+- **Data:** PostgreSQL, Redis / Valkey, Prisma, Kysely, TypeORM
+- **Frontend:** React, React Native, TanStack Router / Query, Tailwind CSS, SCSS
+- **Quality and delivery:** Playwright, Vitest, GitHub Actions, ESLint, Docker, Linux VPS
+- **AI-assisted development:** Claude Code, AGENTS.md / CLAUDE.md rules, agent skills, hooks, spec-driven development
 
-<div>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />
-</div>
+## What I build
 
-### Socials 📬
+- **Commercial work:** enterprise platform and ERP (NestJS microservices, contract workflows, report exports, React admin screens).
+- **IWatermelon:** a production Ukrainian Discord bot, listed on top.gg. Modular event-driven architecture, PostgreSQL with migrations, Valkey cache, UA/EN localization, CI on every pull request. I built it alone and run it on my own VPS.
+- **Agent tooling:** design rules, skills, hooks and verifier sub-agents for AI-assisted development, plus a CI agent that keeps a project knowledge base in sync with the code.
 
-<p align="left">
-  <a href="mailto:vitaliysamborsky2002@gmail.com" target="_blank" rel="noreferrer" style="text-decoration: none; display: flex; align-items: center;">
-    <img src="https://www.svgrepo.com/show/303161/gmail-icon-logo.svg" width="32" height="32" alt="Email" />
-    <b style="margin-left: 8px;">Email</b>
-  </a>
-</p>
+My production code is in private repositories, so this profile shows older learning projects. I am glad to walk through the real work in an interview.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/vitalii-s-7554b4262/" target="_blank" rel="noreferrer" style="text-decoration: none; display: flex; align-items: center;">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" />
-    <b style="margin-left: 8px;">LinkedIn</b>
-  </a>
-</p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/vitalii-s-7554b4262/) · Telegram: [@samb_vi](https://t.me/samb_vi)
